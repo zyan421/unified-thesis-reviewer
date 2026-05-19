@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+dist/
+.release/
+repo/
+*.annotated.pdf
+*.annotated.docx
+*.positions.json
+*.crossref.json
+*.xfdf
+!tests/fixtures/*.annotated.docx
+!tests/fixtures/*.xfdf
